@@ -3,15 +3,15 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "helios-trajectory-analysis"
-version = "0.1.0"
-description = "QRNG and consciousness research platform with trajectory analysis"
+name = "qrng-analysis-toolkit"
+version = "1.0.0"
+description = "Toolkit for collecting, testing, and visualizing quantum random number generator data"
 readme = "README.md"
 requires-python = ">=3.8"
 authors = [
-    {name = "Helios Team", email = "helios@example.com"}
+    {name = "Alexander Bone"}
 ]
-keywords = ["qrng", "consciousness", "chaos", "entropy", "trajectory-analysis"]
+keywords = ["qrng", "randomness-testing", "nist-sp-800-22", "chaos", "entropy"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
@@ -38,9 +38,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/helios-trajectory-analysis"
-Documentation = "https://helios-trajectory-analysis.readthedocs.io"
-Repository = "https://github.com/helios-trajectory-analysis"
+Homepage = "https://github.com/vikingdude81/qrng-analysis-toolkit"
+Documentation = "https://github.com/vikingdude81/qrng-analysis-toolkit/tree/main/docs"
+Repository = "https://github.com/vikingdude81/qrng-analysis-toolkit"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -65,7 +65,7 @@ warn_unused_configs = true
 ignore_missing_imports = true
 
 [tool.coverage.run]
-source = ["helios-trajectory-analysis"]
+source = ["."]
 omit = ["*/tests/*", "*/__init__.py"]
 
 [tool.coverage.report]

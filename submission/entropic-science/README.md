@@ -5,7 +5,7 @@ Drop-in Markdown entries for submitting the QRNG Analysis Toolkit to
 should land at inside `artifacts/entropic-science/src/content/` in the
 entropic-science monorepo.
 
-- Target repo: <https://github.com/entropic-science/entropic.science>
+- Target repo: the entropic.science site repo (private; ask the site owner for access)
 - Org: <https://github.com/Entropic-Science>
 - Community Discord: <https://discord.gg/2EbveaB2wS>
 
@@ -20,7 +20,7 @@ entropic-science monorepo.
 
 ## Submission steps
 
-1. Fork the entropic-science repo.
+1. Get access to the site repo from the site owner, then fork or branch it.
 2. Copy these files into the matching paths above.
 3. From the workspace root, run:
    ```bash
@@ -38,5 +38,5 @@ entropic-science monorepo.
 
 - `status` starts as `draft` on the project and blog post — flip to `live` after
   review.
-- `publishedAt` uses today's date (2026-05-17). Adjust if you submit later.
-- All entries are `scope: community`.
+- `publishedAt` is set to 2026-09-16. Adjust if you submit later.
+- The project is `scope: personal`. `community` is for projects the collective has formally adopted.

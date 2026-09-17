@@ -1,87 +1,99 @@
 ---
 title: QRNG Analysis Toolkit
 summary: Open-source pipeline for collecting, comparing, and stress-testing quantum random number generators across hardware sources.
-scope: community
+scope: personal
 status: draft
 owners: [alexander-bone]
 repoUrl: https://github.com/vikingdude81/qrng-analysis-toolkit
 tags: [qrng, entropy, chaos, nist-sp-800-22, quantum, reproducibility]
-publishedAt: 2026-05-17
+publishedAt: 2026-09-16
 ---
 
 ## What it is
 
-The **QRNG Analysis Toolkit** is a Python pipeline for collecting, analyzing,
-and visualizing data from multiple Quantum Random Number Generator (QRNG)
-hardware sources. It bundles a battery of randomness, chaos, and
-consciousness-style metrics so that streams from very different hardware can be
-compared on equal footing.
+The **QRNG Analysis Toolkit** is a Python pipeline for collecting, analysing,
+and visualising data from quantum random number generator (QRNG) sources. It
+runs the same randomness, entropy, and dynamical-systems measures on every
+source, so streams from very different hardware can be compared directly.
 
-It ships with **509,000+ pre-collected samples** across seven sources and
-roughly 300 MB of raw stream data, so reviewers can reproduce every figure
-without re-running the hardware collectors.
+It includes **509,000+ pre-collected samples** from eight sources (four quantum,
+two classical controls, two experimental). Reviewers can rerun the analyses
+without API keys.
 
 ## What it produces
 
-- **NIST SP 800-22** test battery results per source.
-- **BiEntropy** and standard Shannon / sample / permutation / approximate
-  entropy estimates.
-- **Chaos metrics**: Hurst exponent, Lyapunov estimates, fractal dimensions,
-  recurrence-style summaries.
-- **Phase-space reconstructions** and trajectory plots for visual auditing.
-- **Cross-source comparison reports** — Outshift vs. ANU vs. IBM Quantum vs.
-  Cipherstone vs. SPDC vs. CPU HWRNG vs. Mersenne Twister baseline.
-- **Inference pilots** that train small classifiers to try to distinguish
-  sources, as a sanity check on "indistinguishability from uniform."
+- **Randomness tests**: a simplified implementation of the NIST SP 800-22
+  battery, plus chi-square, Kolmogorov-Smirnov, serial correlation, compression
+  ratio, and Monte Carlo pi checks. For formal compliance, use the official
+  NIST suite.
+- **Entropy estimates**: Shannon, min-entropy, BiEntropy, and sample,
+  approximate, and permutation entropy. Two experimental hybrid estimators,
+  SWWE and NSAE, are included for short or non-stationary series.
+- **Dynamical-systems measures**: Hurst exponent, Lyapunov estimates,
+  correlation dimension, and recurrence quantification.
+- **Phase-space reconstructions** and trajectory plots for visual checks.
+- **Cross-source comparison reports** covering the quantum sources and the
+  classical controls.
+- **Classifier pilots** that try to tell sources apart from their statistics.
+  They are a check on whether the streams really are indistinguishable.
 
 ## Sources currently wired up
 
 | Source | Type | Collector |
 |---|---|---|
-| IBM Quantum (Qiskit) | Superconducting QPU | `collectors/ibm_quantum_qrng.py` |
-| ANU QRNG | Vacuum-fluctuation API | `collectors/qrng_outshift_client.py`* |
-| Cipherstone | Commercial QRNG API | `collectors/collect_cipherstone_stream.py` |
-| Outshift | Commercial QRNG API | `collectors/qrng_outshift_client.py` |
-| SPDC rig | Spontaneous parametric down-conversion | `collectors/qrng_spdc_source.py` |
-| CPU HWRNG | Hardware RNG (RDRAND / `/dev/hwrng`) | `collectors/cpu_hwrng.py` |
-| PRNG baseline | Mersenne Twister | reference baseline |
-
-\* shared client; API keys per source.
+| IBM Quantum (Qiskit) | Superconducting qubit measurement | `collectors/ibm_quantum_qrng.py` |
+| ANU QRNG | Vacuum-fluctuation API | `collectors/collect_all_sources.py` |
+| Outshift | SPDC photon-pair API | `collectors/qrng_outshift_client.py` |
+| Cipherstone Qbert | Photonic chip | `collectors/collect_cipherstone_stream.py` |
+| Seeed XIAO SAMD21 | Hardware RNG over USB serial | `collectors/xiao_serial_source.py` |
+| SPDC model | Simulated SPDC source | `collectors/qrng_spdc_source.py` |
+| CPU HWRNG | RDRAND / OS hardware RNG (control) | `collectors/cpu_hwrng.py` |
+| Mersenne Twister | Deterministic PRNG (control) | built-in baseline |
 
 ## Why it exists
 
-Most randomness audits stop at NIST SP 800-22. That tells you whether a stream
-is *not obviously broken*, not whether two "good" sources behave the same way.
-This toolkit treats QRNG streams as **time series** and asks chaos- and
-information-theoretic questions on top of the standard tests:
+Most randomness audits stop at NIST SP 800-22. A pass there shows a stream is
+not obviously broken. It does not show that two passing sources behave the same
+way. This toolkit treats QRNG output as a time series and adds
+information-theoretic and dynamical-systems measures on top of the standard
+tests:
 
-- Are the chaos signatures consistent across sources that all pass NIST?
+- Do sources that pass the standard tests also agree on the other measures?
 - Do entropy estimators agree at small sample sizes?
 - Can a small classifier separate sources that should be indistinguishable?
-- What does the trajectory of a 24-hour collection actually look like?
+
+Current results in the repo show most production sources passing the core
+battery. IBM Quantum output is marginal, and raw, unconditioned Cipherstone M2
+output fails, which is expected for that source.
+
+## Scope and limits
+
+Some module names (for example `consciousness_metrics.py`) come from an earlier,
+speculative research framing. Those modules compute ordinary signal statistics:
+entropy, participation ratio, phase coherence, and a criticality index. The
+toolkit does not measure consciousness and makes no claim that consciousness
+affects random number generation.
 
 ## What state it is in
 
-- ~40 analysis modules under `analysis/`, `metrics/`, `measures/`, and
-  `inference_framework/`.
-- 35 unit tests passing; 19 known import-path errors in `tests/` that do not
-  block the analysis pipeline.
-- GPU acceleration path via `cuquantum_accelerator/` (CUDA 12 + cuQuantum).
-- Reproducible dataset under `qrng_streams/` (296 MB, kept under GitHub's
-  single-file limit).
-- Citation file in `CITATION.cff`, MIT licensed.
+- Around 40 analysis modules under `analysis/`, `metrics/`, `measures/`, and
+  `inference_framework/`, with a pytest suite in `tests/`.
+- An optional GPU path in `cuquantum_accelerator/` (CUDA).
+- Raw stream data under `data/qrng_streams/` and `qrng_streams/`.
+- MIT licensed, with a `CITATION.cff` file.
 
 ## What help is wanted
 
-- **Fresh API keys / new sources.** Cipherstone, ANU, Outshift, and IBM Quantum
-  rotate keys; contributions for new public QRNG endpoints are welcome.
-- **Statistical review** of the BiEntropy and epiplexity implementations.
-- **Independent reruns** of the cross-source comparison on a different machine
-  to confirm the cuQuantum-accelerated path matches the CPU path bit-for-bit.
-- **Visualization polish** — the trajectory plots could use a designer.
+- **New sources**, including public QRNG endpoints not listed above.
+- **Statistical review** of the BiEntropy, epiplexity, and hybrid entropy
+  estimators, including comparisons against known deterministic and
+  pseudo-random baselines.
+- **Independent reruns** of the cross-source comparison on other machines,
+  including a check that the GPU and CPU paths agree within numerical
+  tolerance.
+- **Visualisation polish** for the trajectory plots.
 
 ## Links
 
 - Repo: <https://github.com/vikingdude81/qrng-analysis-toolkit>
-- Sister repo (trajectory analysis): <https://github.com/vikingdude81/helios-trajectory-analysis>
 - Cite via `CITATION.cff` in the repo root.
