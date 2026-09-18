@@ -75,7 +75,7 @@ python collectors/collect_all_sources.py -n 1000
 | **PRNG (Mersenne Twister)** | Classical | Deterministic algorithm | 22,000 | None |
 | **Cipherstone M2 (Raw)** | Experimental | Unconditioned photonic | 5,000 | Required |
 
-A **Seeed XIAO SAMD21 hardware RNG** can also be read over USB serial (`collectors/xiao_serial_source.py`, `run_xiao_hardware.py --port COM4`). No pre-collected XIAO samples are included in the counts above.
+A **Seeed XIAO SAMD21 hardware RNG** can also be read over USB serial (`collectors/xiao_serial_source.py`, `run_xiao_hardware.py --port COM4`). XIAO data is not included in the counts above. `qrng_streams/` holds 32 blocks of its **raw, unconditioned** output (`TE_block*.bin`/`.csv`, about 33.5M bytes in total). These are expected to fail uniformity and independence tests: the bits are about 49.8% ones and neighbouring bytes are slightly correlated. SHA-256 conditioning (64 raw bytes in, 32 out) removes both, and the output then passes. Von Neumann debiasing fixes the bias but not byte-level uniformity.
 
 ### Getting API Keys
 
@@ -183,7 +183,7 @@ qrng-analysis-toolkit/
 │   ├── logger_config.py            # Logging setup
 │   └── data_stream_loader.py       # Generic data loading
 │
-├── qrng_streams/             # Raw .bin/.csv blocks from hardware runs
+├── qrng_streams/             # Raw, unconditioned XIAO .bin/.csv blocks
 ├── submission/entropic-science/ # Entries for entropic.science
 ├── run_qrng_analysis.py      # Trajectory pipeline (SPDC simulation source)
 ├── run_xiao_hardware.py      # Same pipeline on the XIAO hardware RNG
