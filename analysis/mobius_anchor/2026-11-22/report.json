@@ -1,0 +1,6519 @@
+{
+ "generated": "2026-11-22",
+ "N": 2000000,
+ "rh_status_note": "RH certified (Alpoege/Claude Lean proof; Lean+Mathlib joint statement 2026-11-21). Mobius anchor band is therefore theorem-anchated asymptotics; finite-N numbers are empirical grade.",
+ "squarefree_density": 0.6079385,
+ "mertens": {
+  "anchor_M_over_sqrtn": {
+   "10000": -0.23,
+   "100000": -0.1517893276880822,
+   "500000": -0.00848528137423857,
+   "2000000": -0.17465537495307723
+  },
+  "coin_band": {
+   "10000": {
+    "mean_abs": 0.8438000000000001,
+    "p95_abs": 2.04,
+    "max_abs": 3.38
+   },
+   "100000": {
+    "mean_abs": 0.8465733524036767,
+    "p95_abs": 1.9830643206915894,
+    "max_abs": 3.90225063264778
+   },
+   "500000": {
+    "mean_abs": 0.9125778696637344,
+    "p95_abs": 1.9920612239587412,
+    "max_abs": 3.24420591208388
+   },
+   "2000000": {
+    "mean_abs": 0.8427864303606222,
+    "p95_abs": 2.0001222412642674,
+    "max_abs": 2.4197194052203654
+   }
+  }
+ },
+ "anchor_battery": {
+  "n_bits": 1215877,
+  "monobit_z": -0.22400212156263563,
+  "block_chi2_128": {
+   "chi2": 9370.03125,
+   "df": 9498,
+   "ratio": 0.9865267687934302
+  },
+  "longest_run": 19,
+  "longest_run_expected": 20.2,
+  "serial_corr": 0.0022024860547840896,
+  "min_entropy_per_bit": 0.9908155320768948
+ },
+ "streams": [
+  {
+   "file": "analysis_stream_20260119_215903.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 2000,
+    "monobit_z": -0.7155417527999327,
+    "block_chi2_128": {
+     "chi2": 19.96875,
+     "df": 14,
+     "ratio": 1.4263392857142858
+    },
+    "longest_run": 10,
+    "longest_run_expected": 11.0,
+    "serial_corr": -0.011764776560868235,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "analysis_stream_20260202_222957.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 2000,
+    "monobit_z": -0.2683281572999747,
+    "block_chi2_128": {
+     "chi2": 10.96875,
+     "df": 14,
+     "ratio": 0.7834821428571429
+    },
+    "longest_run": 11,
+    "longest_run_expected": 11.0,
+    "serial_corr": -0.011541957468144928,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anu_stream_20260119_220832.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0309834541140255,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anu_stream_20260119_220934.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 4000,
+    "monobit_z": -0.8538149682454624,
+    "block_chi2_128": {
+     "chi2": 28.875,
+     "df": 30,
+     "ratio": 0.9625
+    },
+    "longest_run": 15,
+    "longest_run_expected": 12.0,
+    "serial_corr": 0.0010682287991227405,
+    "min_entropy_per_bit": 0.9198924140832542
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260121_204823.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.83412104289766,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0016408012691063812,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260123_213831.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 2.0238577025077626,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.029049083452154047,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260125_093144.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.8973665961010275,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02270716026187886,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260201_214238.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.4665765749313358,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05313785593288694,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260202_221540.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0012267282436138115,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260206_224618.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0030663289032496184,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260206_224718.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019426623912969843,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260209_220658.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.025395934405196337,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260209_220809.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.019603514560958556,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260223_121638.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.0119288512538813,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.05613776070368684,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260223_121804.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -0.78,
+    "block_chi2_128": {
+     "chi2": 60.34375,
+     "df": 77,
+     "ratio": 0.783685064935065
+    },
+    "longest_run": 17,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.00023762235210513438,
+    "min_entropy_per_bit": 0.9397995487934372
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260223_122835.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01819166432668779,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260329_185929.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.036097157879579095,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "anuqrngvacuumfl_20260329_190033.json",
+   "source": "anu_qrng_vacuum_fluctuation",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 1.04,
+    "block_chi2_128": {
+     "chi2": 78.6875,
+     "df": 77,
+     "ratio": 1.0219155844155845
+    },
+    "longest_run": 16,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.011408451898957152,
+    "min_entropy_per_bit": 0.9473931188332413
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cipherstone_stream_20260120_173640.json",
+   "source": "cipherstone_qbert_conditioned",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011155918292038037,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cipherstone_stream_20260120_173641.json",
+   "source": "cipherstone_qbert_raw",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -31.622776601683793,
+    "longest_run": 1000,
+    "longest_run_expected": 10.0,
+    "serial_corr": NaN,
+    "min_entropy_per_bit": -0.0
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "cipherstone_stream_20260120_173659.json",
+   "source": "cipherstone_qbert_conditioned",
+   "battery": {
+    "n_bits": 4000,
+    "monobit_z": -0.8221921916437787,
+    "block_chi2_128": {
+     "chi2": 29.5625,
+     "df": 30,
+     "ratio": 0.9854166666666667
+    },
+    "longest_run": 10,
+    "longest_run_expected": 12.0,
+    "serial_corr": -0.004921042177320625,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cipherstone_stream_20260121_204429.json",
+   "source": "cipherstone_qbert_conditioned",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02088076837341913,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cipherstoneqber_20260121_204717.json",
+   "source": "cipherstone_qbert_raw",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -31.622776601683793,
+    "longest_run": 1000,
+    "longest_run_expected": 10.0,
+    "serial_corr": NaN,
+    "min_entropy_per_bit": -0.0
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "cipherstoneqber_20260121_204821.json",
+   "source": "cipherstone_qbert_raw",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -31.622776601683793,
+    "longest_run": 1000,
+    "longest_run_expected": 10.0,
+    "serial_corr": NaN,
+    "min_entropy_per_bit": -0.0
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "cipherstoneqber_20260123_213830.json",
+   "source": "cipherstone_qbert_raw",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -31.622776601683793,
+    "longest_run": 1000,
+    "longest_run_expected": 10.0,
+    "serial_corr": NaN,
+    "min_entropy_per_bit": -0.0
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "cipherstoneqber_20260125_093140.json",
+   "source": "cipherstone_qbert_conditioned",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.7076299364909249,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011857008496852797,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cipherstoneqber_20260125_093143.json",
+   "source": "cipherstone_qbert_raw",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -31.622776601683793,
+    "longest_run": 1000,
+    "longest_run_expected": 10.0,
+    "serial_corr": NaN,
+    "min_entropy_per_bit": -0.0
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "cpu_hwrng_20260115_235746.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02107115372282443,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260121_204829.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7076299364909249,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.022004172641668884,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260123_213837.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.025026052104208583,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260125_093150.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5811388300841898,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.10777018883085598,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260201_214244.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01072453774235457,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260202_221547.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.026979253511190897,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260206_224624.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.016919531018529912,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260206_224726.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0650746699372339,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260209_220704.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02488535420660125,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260209_220857.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03184064440408647,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260223_121644.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03268566851161386,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260223_121817.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -0.34,
+    "block_chi2_128": {
+     "chi2": 92.78125,
+     "df": 77,
+     "ratio": 1.2049512987012987
+    },
+    "longest_run": 13,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.005112121520430069,
+    "min_entropy_per_bit": 0.9216464560088007
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260223_122900.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.024352265129195583,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260329_190009.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008974271617661195,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260329_190121.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -1.16,
+    "block_chi2_128": {
+     "chi2": 77.75,
+     "df": 77,
+     "ratio": 1.0097402597402598
+    },
+    "longest_run": 14,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.011039518993158342,
+    "min_entropy_per_bit": 0.9473931188332413
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260413_221446.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -0.22,
+    "block_chi2_128": {
+     "chi2": 100.46875,
+     "df": 77,
+     "ratio": 1.3047889610389611
+    },
+    "longest_run": 12,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.012906649477004584,
+    "min_entropy_per_bit": 0.9216464560088007
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260414_232512.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 2.08,
+    "block_chi2_128": {
+     "chi2": 70.9375,
+     "df": 77,
+     "ratio": 0.9212662337662337
+    },
+    "longest_run": 12,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.009672479197323069,
+    "min_entropy_per_bit": 0.9287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260414_232654.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 0.96,
+    "block_chi2_128": {
+     "chi2": 82.6875,
+     "df": 77,
+     "ratio": 1.0738636363636365
+    },
+    "longest_run": 13,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.00780741600489874,
+    "min_entropy_per_bit": 0.9216464560088007
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "cpuhwrngbcrypt_20260424_234031.json",
+   "source": "cpu_hwrng_bcrypt",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.010891089108910847,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260223_122704.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002474254916428714,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260223_122743.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -0.8,
+    "block_chi2_128": {
+     "chi2": 79.21875,
+     "df": 77,
+     "ratio": 1.0288149350649352
+    },
+    "longest_run": 17,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.00536328732659454,
+    "min_entropy_per_bit": 0.9360764131599677
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260223_122846.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -2.4072796185143232e-05,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260329_185952.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.00909090909090905,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260329_190101.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 0.36,
+    "block_chi2_128": {
+     "chi2": 101.34375,
+     "df": 77,
+     "ratio": 1.3161525974025974
+    },
+    "longest_run": 13,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.0004871037336112931,
+    "min_entropy_per_bit": 0.9473931188332413
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260414_232631.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 1.5,
+    "block_chi2_128": {
+     "chi2": 87.5625,
+     "df": 77,
+     "ratio": 1.1371753246753247
+    },
+    "longest_run": 13,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.006127003976717658,
+    "min_entropy_per_bit": 0.9360764131599677
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_fez_20260424_234014.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0046070569403512856,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_marrakesh_20260413_221429.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 3.24,
+    "block_chi2_128": {
+     "chi2": 118.96875,
+     "df": 77,
+     "ratio": 1.5450487012987013
+    },
+    "longest_run": 14,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.01407269630185807,
+    "min_entropy_per_bit": 0.9324007072969968
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_torino_20260208_000921.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02700265337042182,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_torino_20260208_001029.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02700265337042182,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "ibmquantum_ibm_torino_20260209_220842.json",
+   "source": "ibm_quantum_superconducting",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2016655108639842,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.053612716763005816,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260121_204829.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.6443843832875573,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04646657904028448,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260123_213837.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.00791495337908768,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260125_093150.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0227400291867794,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260201_214244.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.005054351311485988,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260202_221547.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.016484773608078814,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260206_224624.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04105042926195798,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260206_224726.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.003564275374719706,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260209_220704.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.4546477236774544,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04335041856130597,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260209_220816.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04612854047982026,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260223_121644.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.06313030094925666,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260223_121817.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 2100,
+    "monobit_z": 0.4364357804719848,
+    "block_chi2_128": {
+     "chi2": 15.9375,
+     "df": 15,
+     "ratio": 1.0625
+    },
+    "longest_run": 12,
+    "longest_run_expected": 11.0,
+    "serial_corr": -0.024390066737283594,
+    "min_entropy_per_bit": 0.8258566033889932
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260329_185935.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009746588693957114,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260329_190045.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 2100,
+    "monobit_z": 0.3491486243775878,
+    "block_chi2_128": {
+     "chi2": 20.875,
+     "df": 15,
+     "ratio": 1.3916666666666666
+    },
+    "longest_run": 13,
+    "longest_run_expected": 11.0,
+    "serial_corr": -0.0033929975504486815,
+    "min_entropy_per_bit": 0.9088641032447621
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260413_221413.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 3100,
+    "monobit_z": 1.4368424162141993,
+    "block_chi2_128": {
+     "chi2": 17.75,
+     "df": 23,
+     "ratio": 0.7717391304347826
+    },
+    "longest_run": 10,
+    "longest_run_expected": 11.6,
+    "serial_corr": 0.018367780736961898,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "outshiftqrngapi_20260414_232512.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 3100,
+    "monobit_z": 0.6825001477017446,
+    "block_chi2_128": {
+     "chi2": 19.84375,
+     "df": 23,
+     "ratio": 0.8627717391304348
+    },
+    "longest_run": 10,
+    "longest_run_expected": 11.6,
+    "serial_corr": -0.06244641897549336,
+    "min_entropy_per_bit": 0.8552248810548475
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "prngmersennetwi_20260121_204718.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04505446937450397,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260121_204829.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03311688311688304,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260123_213837.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.8973665961010275,
+    "longest_run": 16,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03878117486001311,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260125_093150.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.0119288512538813,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002042044451576672,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260201_214244.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.045347755664961374,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260202_221547.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.005014068249044053,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260206_224624.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0096525096525097,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260206_224726.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04169340349075984,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260209_220704.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.006102845587173195,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260209_220857.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007409783486309255,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260223_121644.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002474254916428742,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260223_121817.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -0.82,
+    "block_chi2_128": {
+     "chi2": 68.125,
+     "df": 77,
+     "ratio": 0.8847402597402597
+    },
+    "longest_run": 14,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.0003672981567597972,
+    "min_entropy_per_bit": 0.9397995487934372
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260223_122900.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.006539017341040506,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260329_190009.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -3.0990321069650117,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.026696554291355725,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260329_190121.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -1.02,
+    "block_chi2_128": {
+     "chi2": 79.4375,
+     "df": 77,
+     "ratio": 1.031655844155844
+    },
+    "longest_run": 17,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.006599312992523628,
+    "min_entropy_per_bit": 0.9360764131599677
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260413_221446.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": -0.86,
+    "block_chi2_128": {
+     "chi2": 78.75,
+     "df": 77,
+     "ratio": 1.0227272727272727
+    },
+    "longest_run": 10,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.00017228690338653397,
+    "min_entropy_per_bit": 0.9435713542437003
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260414_232512.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 2.04,
+    "block_chi2_128": {
+     "chi2": 72.0,
+     "df": 77,
+     "ratio": 0.935064935064935
+    },
+    "longest_run": 13,
+    "longest_run_expected": 13.3,
+    "serial_corr": 0.02329583396124764,
+    "min_entropy_per_bit": 0.9287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260414_232654.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 10000,
+    "monobit_z": 0.04,
+    "block_chi2_128": {
+     "chi2": 61.21875,
+     "df": 77,
+     "ratio": 0.7950487012987013
+    },
+    "longest_run": 18,
+    "longest_run_expected": 13.3,
+    "serial_corr": -0.005700660588170698,
+    "min_entropy_per_bit": 0.9324007072969968
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "prngmersennetwi_20260424_234031.json",
+   "source": "prng_mersenne_twister",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01682494759152091,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260114_190247.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015160504125220168,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260115_234158.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.08300865800865788,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260116_224644.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.004990059961041422,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260116_224709.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04057679279267315,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260118_181115.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5059644256269407,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019279494549597306,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260119_215717.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.016876182540236956,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260204_215713.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7076299364909249,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.004044318656932366,
+    "min_entropy_per_bit": 0.6947862376664824
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260204_215943.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7708754896942924,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.034280062617719126,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260205_174550.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002778178669360656,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_20260206_224146.json",
+   "source": "outshift_qrng_api",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8221921916437787,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011695296629635364,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0000.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.016954995112086087,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0001.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.050547784799974335,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0002.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.3400854685246006,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.021512007545527144,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0003.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01120861412101326,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0004.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03162546724013733,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0005.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.027524370563188856,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0006.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.020704116379914442,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0007.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0026422356761958113,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0008.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.005231635156588221,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0009.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.038760684446012515,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0010.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03706301554345983,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0011.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.4546477236774544,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03914552157883328,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0012.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.028514202997757913,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0013.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.7708754896942924,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -2.814138230461479e-05,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0014.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.2768399153212333,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01226410546171122,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0015.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.9486832980505138,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0422359500982791,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0016.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02402465059274416,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0017.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0070423382010852895,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0018.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.06268063583815042,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0019.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0014812138728323618,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0020.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0013632171925745905,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0021.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0019658188237181725,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0022.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.003038185746398777,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0023.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011010020040079935,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0024.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.31622776601683794,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.017140337515532993,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0025.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04528070428633282,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0026.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.0119288512538813,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.044065253416851906,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0027.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04928561119930728,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0028.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01142914495855623,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0029.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.034609826589595466,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0030.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015343658672721291,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0031.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.4546477236774544,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.004988072001734873,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0032.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.025050702622107013,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0033.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.075174404457249,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03398093312147914,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0034.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.06191160300809824,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0035.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011269423825934322,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0036.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.014966651702687024,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0037.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5178932768808222,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007428686219365234,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0038.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.036234355710661935,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0039.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.06637398974293131,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0040.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.021022044088176473,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0041.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0071069245429645845,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0042.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.83412104289766,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.013693451767909471,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0043.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.040706543688008356,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0044.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03537020036863,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0045.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0015318725738667405,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0046.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009179902027595886,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0047.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.09498536898224237,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": false
+  },
+  {
+   "file": "qrng_stream_qhw_0048.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0010020040080161853,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0049.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0030180844583648915,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0050.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019512468991910968,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0051.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.001965818823718197,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0052.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015213408651375276,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0053.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002922077922077877,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0054.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03578595058619617,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0055.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04386211218930277,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0056.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.05909632011201149,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0057.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.003488665849355194,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0058.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.038961038961039,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0059.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024552989650117388,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0060.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0006775746840056925,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0061.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.020629510842565427,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0062.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.06861844829214575,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0063.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.021046598314989447,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0064.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.021006348799853993,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0065.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007106924542964587,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0066.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 17,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.013460844460483611,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0067.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03672534973664137,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0068.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.075174404457249,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03384912959381054,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0069.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009131358479977713,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0070.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.003244211222530423,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0071.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.030097087378640794,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0072.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5059644256269407,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02878092979238081,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0073.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 2.4033310217279684,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0007861128224597748,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0074.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.019018036072144247,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0075.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.4546477236774544,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.06115810019518527,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0076.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.06749398561961213,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0077.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019083388115518143,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0078.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.018664047151276966,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0079.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 2.0238577025077626,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.004997827031725322,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0080.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.009930665896287721,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0081.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03487160163233894,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0082.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.020343050748169497,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0083.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.05909632011201145,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0084.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04517176413997679,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0085.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008688191362369186,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0086.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.0119288512538813,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04204445157666692,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0087.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.00913135847997753,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0088.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.0119288512538813,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.022136357070634088,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0089.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03503406813627242,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0090.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.038691311495128465,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0091.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019819176618870147,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0092.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.013804505726462165,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0093.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.013379575798885435,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0094.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0004250950453276684,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0095.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5811388300841898,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02659166261532835,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0096.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5178932768808222,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0032215563089480993,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0097.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.4546477236774544,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.004988072001734948,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0098.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02103022869922801,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0099.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.05714285714285707,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0100.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5178932768808222,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024868647267702482,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0101.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.029030060120240578,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0102.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002954049894183158,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0103.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5178932768808222,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008625954198473229,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0104.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 2.2135943621178655,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0322867790943599,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0105.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04386211218930274,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0106.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3914021704740869,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.05309297415265306,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0107.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03510044732778667,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0108.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7708754896942924,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.017936120025527226,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0109.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01173066430003946,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0110.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.013939043767152997,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0111.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03513778936470822,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0112.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.83412104289766,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.010411849229696764,
+    "min_entropy_per_bit": 0.7112786697048771
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0113.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007022156668067986,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0114.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.025010421009557214,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0115.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03623435571066195,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0116.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.042619992782388906,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0117.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04299605592252929,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0118.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05054778479997438,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0119.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02532193659091995,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0120.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04632936587558293,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0121.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03703807615230475,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0122.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 17,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01654108807883949,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0123.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8221921916437787,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.00768857463614921,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0124.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03252401279431763,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0125.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.032646351269226014,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0126.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.013241448982537244,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0127.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.022975052908356296,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0128.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.037063015543459844,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0129.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04905850948704992,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0130.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.4546477236774544,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.043017058395155,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0131.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04253552981938338,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0132.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.039014966291774464,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0133.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8221921916437787,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01570201862312156,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0134.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0630395921344802,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0135.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03081252706018187,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0136.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.12649110640673517,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008994132170744601,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0137.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009860002406835437,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0138.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.012915121758280834,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0139.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.018994444756186585,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0140.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.022410805954825287,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0141.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.013184584178499017,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0142.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.005014068249043997,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0143.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024463016759426363,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0144.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05259464514958996,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0145.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.9486832980505138,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024146023511773397,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0146.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.0238577025077626,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.029049083452154036,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0147.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009010020040080302,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0148.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02312456158396096,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0149.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.00042509504532764947,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0150.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0009379358998175496,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0151.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.2768399153212333,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0525132557779055,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0152.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.044950395840273556,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0153.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01484819087782313,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0154.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5178932768808222,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02749698674166336,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0155.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03340684014273694,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0156.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024552989650117367,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0157.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.06313030094925676,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0158.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02104659831498953,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0159.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.034221188174415336,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0160.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5178932768808222,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.045455641290479284,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0161.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.014404514404514334,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0162.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02686223733053257,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0163.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0013632171925745471,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0164.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.075174404457249,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.014119601328903587,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0165.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.3914021704740869,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.017198178591219013,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0166.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02425953859358968,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0167.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5178932768808222,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0695352801676452,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0168.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019426623912969787,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0169.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.8973665961010275,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.046818182159080145,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0170.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03268566851161383,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0171.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.6563132345414386,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.006111344422118114,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0172.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 15,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02303844550688067,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0173.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.150348808914498,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0036481654821168058,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0174.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04534775566496135,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0175.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.039014966291774575,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0176.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.5178932768808222,
+    "longest_run": 22,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.022770002194824238,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0177.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8221921916437787,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01970874061660773,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0178.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.047000256525363875,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0179.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009010020040080308,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0180.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04504609218436894,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0181.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04503078205807294,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0182.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02502605210420851,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0183.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8221921916437787,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02176738141650425,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0184.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.05111750654005521,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0185.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.025478166726813425,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0186.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5692099788303083,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03340684014273692,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0187.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 2.4033310217279684,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.006983364110669449,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0188.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3914021704740869,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.038961925489282755,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0189.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.7708754896942924,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.058379839222294345,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0190.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.018266892461295224,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0191.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0027142101127380094,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0192.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.3914021704740869,
+    "longest_run": 15,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.009000216872695638,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0193.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.019288602367619066,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0194.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.020923940278779092,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0195.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04648054648054642,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0196.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5059644256269407,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.031294600635091825,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0197.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03432965128871556,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0198.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 15,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.058899694537757855,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0199.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0027781786693606156,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0200.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.006385506385506295,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0201.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.054068041402551524,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0202.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02507535432565907,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0203.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.022136357070634147,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0204.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.027470895311345417,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0205.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04263005780346831,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0206.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0025622518946228166,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0207.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03553627213446674,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0208.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.4546477236774544,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019273101209891237,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0209.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8221921916437787,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0036818526426629795,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0210.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7708754896942924,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03617373685395428,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0211.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.023038445506880615,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0212.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.83412104289766,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03049960006103532,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0213.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.150348808914498,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.06259514316781445,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0214.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03268566851161382,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0215.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.044251658336343314,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0216.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.0119288512538813,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.034028725026077136,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0217.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0230384455068806,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0218.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04715101714545544,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0219.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015274459187765795,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0220.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0009979999919918997,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0221.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0009979999919918939,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0222.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5811388300841898,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009534907129974958,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0223.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.017099567099567017,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0224.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.00247425491642873,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0225.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024963524718220352,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0226.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009018108361590036,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0227.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0030381857463987086,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0228.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8221921916437787,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0036818526426629955,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0229.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.0238577025077626,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.037090101564845095,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0230.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015014028056112159,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0231.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0010501507086514651,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0232.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.023087652918585274,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0233.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04247104247104243,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0234.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02955202312138729,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0235.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04670221723266902,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0236.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.07677843312845878,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0237.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 18,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.06305461366423783,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0238.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.9606121493043953,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0068802079886918915,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0239.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.3281566172707193,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04087786442646317,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0240.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.9606121493043953,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01893867777939931,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0241.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03846153846153842,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0242.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.4546477236774544,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.004988072001734907,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0243.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.3281566172707193,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.005331620362935629,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0244.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.041067119850577524,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0245.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02322299771209928,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0246.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0026898988276858483,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0247.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0030663289032495907,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0248.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002474254916428737,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0249.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.3281566172707193,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04297336149503283,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0250.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.025026052104208517,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0251.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05494047380446536,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0252.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.9606121493043953,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03689906263829108,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0253.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.006958250497017869,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0254.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.018732937208928827,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0255.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01263348057062743,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0256.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03162546724013728,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0257.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.042630057803468284,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0258.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3914021704740869,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02501044119376158,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0259.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.035449077815183916,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0260.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011155918292038047,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0261.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.075174404457249,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.051955973171832884,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0262.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.017014096249019315,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0263.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.31622776601683794,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.023124561583960968,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0264.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.024259538593589678,
+    "min_entropy_per_bit": 0.7112786697048771
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0265.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01098623614195145,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0266.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8221921916437787,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002274204028589929,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0267.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.001226728243613704,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0268.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04480107123970685,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0269.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04299605592252929,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0270.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.010986236141951426,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0271.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8221921916437787,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04635044401126264,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0272.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5178932768808222,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0475652872639615,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0273.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.018797806321258402,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0274.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.25298221281347033,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02095925991515318,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0275.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03402872502607714,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0276.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009090909090909134,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0277.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03320799493301475,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0278.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8221921916437787,
+    "longest_run": 16,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007688574636149171,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0279.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02939617793480006,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0280.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.025395934405196323,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0281.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.9606121493043953,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.005178261802015444,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0282.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.3281566172707193,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.014893309454781968,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0283.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008529186507561617,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0284.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.029153806068866122,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0285.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0370342165703037,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0286.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.025831280046871182,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0287.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01669880804073263,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0288.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.00909090909090903,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0289.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0232997001538912,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0290.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008974271617661228,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0291.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.5059644256269407,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.045347755664961346,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0292.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.00934237995824638,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0293.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.009795580952992489,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0294.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.010486509897019701,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0295.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5178932768808222,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008625954198473278,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0296.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.030517147348497014,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0297.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01301007218476252,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0298.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04449461818784202,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0299.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.31622776601683794,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05295921436077176,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0300.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.9606121493043953,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.028861085408536803,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0301.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015343658672721285,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0302.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01709956709956713,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0303.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.8973665961010275,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03476267121047955,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0304.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.045423198749047815,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0305.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5811388300841898,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03763335026521081,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0306.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 16,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02077085906871775,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0307.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03086691948143576,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0308.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.075174404457249,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01587811135626679,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0309.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01302214847413602,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0310.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.83412104289766,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.024594779391063176,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0311.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.0,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0070060120240480524,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0312.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03584780033249193,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0313.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.041067119850577476,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0314.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.016876182540236977,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0315.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.011429144958556228,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0316.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7708754896942924,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.030263433183623234,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0317.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.027026052104208356,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0318.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04247104247104244,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0319.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5811388300841898,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009534907129974932,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0320.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.030866919481435728,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0321.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6324555320336759,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01942662391296984,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0322.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.83412104289766,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.026482049894767615,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0323.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8221921916437787,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0022742040285899687,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0324.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.9486832980505138,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.015930197601802965,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0325.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.31622776601683794,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.01714033751553295,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0326.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.4427188724235731,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019218203181737212,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0327.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0017777314060531465,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0328.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.020252382665184258,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0329.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02776752182414395,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0330.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.005538000064162183,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0331.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0470502887790905,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0332.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.7589466384404111,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.009641298767967299,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0333.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 2.3400854685246006,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.009727281518971112,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0334.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02200513520019254,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0335.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.06707040910037491,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0336.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.054144267030410025,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0337.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.012238070808373362,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0338.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.1384199576606167,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.007721449919013322,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0339.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.023518419777549922,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0340.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8854377448471462,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.013867383368767305,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0341.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.6957010852370434,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.018585348249729267,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0342.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.9486832980505138,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.011922575490445328,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0343.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.007006012024048041,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0344.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.022081360828051053,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0345.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04169340349075981,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0346.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2016655108639842,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.015593704764398848,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0347.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5059644256269407,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.026807620147207264,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0348.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002994011976047957,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0349.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.075174404457249,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.023895413981948135,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0350.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.5178932768808222,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.019469666532744137,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0351.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.062475936858316095,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0352.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.1384199576606167,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.003712235537987208,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0353.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6957010852370434,
+    "longest_run": 13,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.002562251894622791,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0354.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.0119288512538813,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03416149068322979,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0355.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2649110640673518,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03549177048773991,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0356.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.8854377448471462,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03378817413905132,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0357.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.8221921916437787,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.022410805954825298,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0358.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.25298221281347033,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01897085230552163,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0359.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2649110640673518,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.027470895311345334,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0360.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.8973665961010275,
+    "longest_run": 14,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01558540803603739,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0361.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.04905850948704987,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0362.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.5692099788303083,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.005296117516878596,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0363.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.01899444475618659,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0364.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.37947331922020555,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.02285755517962941,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0365.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3914021704740869,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.023096942094990303,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0366.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.18973665961010278,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.026979253511190883,
+    "min_entropy_per_bit": 0.7673002535434241
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0367.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3281566172707193,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.022916181466282253,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0368.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.06324555320336758,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03703807615230472,
+    "min_entropy_per_bit": 0.7886832943267266
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0369.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.18973665961010278,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.018994444756186495,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0370.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3914021704740869,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007048362611147336,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0371.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.03563178752582039,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0372.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -2.3400854685246006,
+    "longest_run": 11,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.0035424836468332544,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0373.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.04048829790215888,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0374.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.3914021704740869,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.012975069925665331,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0375.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.6324555320336759,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05463731504871871,
+    "min_entropy_per_bit": 0.7473931188332412
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0376.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.007587545526038595,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0377.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.8973665961010275,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.008522704420222954,
+    "min_entropy_per_bit": 0.8947862376664825
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0378.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -1.2016655108639842,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.009501445086705173,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0379.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.06324555320336758,
+    "longest_run": 16,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.05104249332659988,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0380.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.4427188724235731,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.008815358530796891,
+    "min_entropy_per_bit": 0.7287712379549449
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0381.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": -0.12649110640673517,
+    "longest_run": 8,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.006982131834833802,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0382.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.9486832980505138,
+    "longest_run": 9,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.02200513520019253,
+    "min_entropy_per_bit": 0.8643856189774726
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0383.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.7076299364909249,
+    "longest_run": 10,
+    "longest_run_expected": 10.0,
+    "serial_corr": 0.03421620707451292,
+    "min_entropy_per_bit": 0.8368849142274855
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0384.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 1.2016655108639842,
+    "longest_run": 12,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.026433026433026398,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0385.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 1000,
+    "monobit_z": 0.7589466384404111,
+    "longest_run": 7,
+    "longest_run_expected": 10.0,
+    "serial_corr": -0.0015318725738667264,
+    "min_entropy_per_bit": 0.8117787378107136
+   },
+   "within_anchor_band": true
+  },
+  {
+   "file": "qrng_stream_qhw_0386.json",
+   "source": "quantum_hardware_256bit",
+   "battery": {
+    "n_bits": 232,
+    "monobit_z": 1.9695964928958383,
+    "longest_run": 8,
+    "longest_run_expected": 7.9,
+    "serial_corr": -0.04038167938931289,
+    "min_entropy_per_bit": 0.5877198910671714
+   },
+   "within_anchor_band": true
+  }
+ ],
+ "summary": {
+  "n_streams": 488,
+  "within_band": 480
+ }
+}
