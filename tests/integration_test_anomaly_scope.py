@@ -26,5 +26,5 @@ def test_anomaly_detection_with_type(anomaly_type):
     assert detected['recall'] > 0.95, f"Recall failed for {anomaly_type}"
     assert detected['fpr'] < 0.01, f"FPR failed for {anomaly_type}"
 
-# Run full test suite
-pytest helios/ --cov=helios --cov-report=term-missing -v
+# Run full test suite:
+#   pytest helios/ --cov=helios --cov-report=term-missing -v
