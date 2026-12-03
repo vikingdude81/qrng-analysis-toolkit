@@ -5,7 +5,8 @@ Tests for shared utility modules in helios.
 import pytest
 import numpy as np
 import sys
-sys.path.insert(0, 'C:\Users\akbon\OneDrive\Documents\GitHub\helios-trajectory-analysis')
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from helios.utils.entropy_utils import (
     calculate_shannon_entropy,
