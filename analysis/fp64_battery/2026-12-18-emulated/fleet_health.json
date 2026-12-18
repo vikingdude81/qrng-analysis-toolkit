@@ -1,0 +1,83 @@
+[
+ {
+  "device_id": "cipherstone_qbert_raw",
+  "device_type": "hw-uncertified",
+  "entropy_rate": 5000,
+  "health_score": 0.54,
+  "streams": 5,
+  "flags": [
+   "4/5 autocorr Bonferroni fail (worst z=6.9 lag 1 in cipherstoneqber_20260121_204821.json)",
+   "1/5 SF outside white band [0.46,0.67]"
+  ]
+ },
+ {
+  "device_id": "anu_qrng_vacuum_fluctuation",
+  "device_type": "remote",
+  "entropy_rate": 37000,
+  "health_score": 1.0,
+  "streams": 16,
+  "flags": [
+   "all lanes pass"
+  ]
+ },
+ {
+  "device_id": "cipherstone_qbert_conditioned",
+  "device_type": "hw-uncertified",
+  "entropy_rate": 7000,
+  "health_score": 1.0,
+  "streams": 4,
+  "flags": [
+   "all lanes pass"
+  ]
+ },
+ {
+  "device_id": "cpu_hwrng_bcrypt",
+  "device_type": "hw-certified",
+  "entropy_rate": 64000,
+  "health_score": 1.0,
+  "streams": 19,
+  "flags": [
+   "all lanes pass"
+  ]
+ },
+ {
+  "device_id": "ibm_quantum_superconducting",
+  "device_type": "remote",
+  "entropy_rate": 47000,
+  "health_score": 1.0,
+  "streams": 11,
+  "flags": [
+   "all lanes pass"
+  ]
+ },
+ {
+  "device_id": "outshift_qrng_api",
+  "device_type": "remote",
+  "entropy_rate": 35400,
+  "health_score": 1.0,
+  "streams": 27,
+  "flags": [
+   "all lanes pass"
+  ]
+ },
+ {
+  "device_id": "prng_mersenne_twister",
+  "device_type": "csprng-null",
+  "entropy_rate": 64000,
+  "health_score": 1.0,
+  "streams": 19,
+  "flags": [
+   "all lanes pass"
+  ]
+ },
+ {
+  "device_id": "quantum_hardware_256bit",
+  "device_type": "hw-certified",
+  "entropy_rate": 386232,
+  "health_score": 1.0,
+  "streams": 387,
+  "flags": [
+   "all lanes pass"
+  ]
+ }
+]
