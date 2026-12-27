@@ -441,6 +441,7 @@ Typical speedup: 10-50x on large datasets.
 | [docs/TESTING.md](docs/TESTING.md) | Testing strategy and coverage |
 | [docs/SCRIPTS.md](docs/SCRIPTS.md) | Script-by-script reference |
 | [docs/NEW_PAPERS_ANALYSIS.md](docs/NEW_PAPERS_ANALYSIS.md) | Recent research papers and their relevance |
+| [docs/TEST_OF_TESTS_2026-12-27.md](docs/TEST_OF_TESTS_2026-12-27.md) | GPU (NVIDIA Warp) battery port + calibrated test-of-tests audit: fidelity gate, 70M-trial nulls, full-archive verdicts (plain-language explanation first) |
 
 ---
 
