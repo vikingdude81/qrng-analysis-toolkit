@@ -1,0 +1,86 @@
+{
+ "tag": "wb-gate-2026-12-26",
+ "streams": 488,
+ "total_bits": 645632,
+ "G1_G2_BITEXACT_FLOAT1e9": true,
+ "fails": [],
+ "G3": {
+  "match_int": true,
+  "match_float": true,
+  "discriminates": true
+ },
+ "speed_ledger": {
+  "numpy_battery_all_streams_s": 0.061,
+  "warp_battery_all_streams_s": 0.566,
+  "numpy_MC_5000_at": 232,
+  "numpy_MC_5000_s": 0.652,
+  "warp_MC_total_M": 1400000,
+  "warp_MC_total_s": 0.237,
+  "MC_speedup_scaled": 769.3
+ },
+ "nulls_M_per_length": 200000,
+ "null_lengths": [
+  232,
+  1000,
+  2000,
+  2100,
+  3100,
+  4000,
+  10000
+ ],
+ "p_pool_size": 1952,
+ "BH_survivors_alpha01": [
+  {
+   "stream": "cipherstone_stream_20260120_173641.json",
+   "stat": "monobit_absz",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstone_stream_20260120_173641.json",
+   "stat": "longest_run",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204717.json",
+   "stat": "monobit_absz",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204717.json",
+   "stat": "longest_run",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204821.json",
+   "stat": "monobit_absz",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204821.json",
+   "stat": "longest_run",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260123_213830.json",
+   "stat": "monobit_absz",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260123_213830.json",
+   "stat": "longest_run",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260125_093143.json",
+   "stat": "monobit_absz",
+   "p": 4.9999750001249995e-06
+  },
+  {
+   "stream": "cipherstoneqber_20260125_093143.json",
+   "stat": "longest_run",
+   "p": 4.9999750001249995e-06
+  }
+ ],
+ "verdict": "PASS",
+ "runtime_s": 3.0
+}
