@@ -1,0 +1,71 @@
+{
+ "tag": "wb-null-10m-2026-12-26",
+ "M_per_length": 10000000,
+ "lengths": [
+  232,
+  1000,
+  2000,
+  2100,
+  3100,
+  4000,
+  10000
+ ],
+ "p_floor": 9.9999990000001e-08,
+ "pool_size": 1946,
+ "bonferroni_alpha05_threshold": 2.5693730729701953e-05,
+ "BH_alpha01_survivors": [
+  {
+   "stream": "cipherstone_stream_20260120_173641.json",
+   "stat": "longest_run",
+   "p": 9.9999990000001e-08
+  },
+  {
+   "stream": "cipherstone_stream_20260120_173641.json",
+   "stat": "chi2_ratio",
+   "p": 3.99999960000004e-07
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204717.json",
+   "stat": "longest_run",
+   "p": 9.9999990000001e-08
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204717.json",
+   "stat": "chi2_ratio",
+   "p": 3.99999960000004e-07
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204821.json",
+   "stat": "longest_run",
+   "p": 9.9999990000001e-08
+  },
+  {
+   "stream": "cipherstoneqber_20260121_204821.json",
+   "stat": "chi2_ratio",
+   "p": 3.99999960000004e-07
+  },
+  {
+   "stream": "cipherstoneqber_20260123_213830.json",
+   "stat": "longest_run",
+   "p": 9.9999990000001e-08
+  },
+  {
+   "stream": "cipherstoneqber_20260123_213830.json",
+   "stat": "chi2_ratio",
+   "p": 3.99999960000004e-07
+  },
+  {
+   "stream": "cipherstoneqber_20260125_093143.json",
+   "stat": "longest_run",
+   "p": 9.9999990000001e-08
+  },
+  {
+   "stream": "cipherstoneqber_20260125_093143.json",
+   "stat": "chi2_ratio",
+   "p": 3.99999960000004e-07
+  }
+ ],
+ "n_survivors": 10,
+ "runtime_s": 92.4,
+ "verdict_note": "exact finite-N p; survivors expected = dead CipherStone channels only if archive unchanged"
+}
